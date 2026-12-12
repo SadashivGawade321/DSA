@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/SadashivGawade321/DSA/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/SadashivGawade321/DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/SadashivGawade321/DSA/tree/master/0069-sqrtx) |
+| [0171-excel-sheet-column-number](https://github.com/SadashivGawade321/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/SadashivGawade321/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/SadashivGawade321/DSA/tree/master/0202-happy-number) |
 | [0224-basic-calculator](https://github.com/SadashivGawade321/DSA/tree/master/0224-basic-calculator) |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/SadashivGawade321/DSA/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/SadashivGawade321/DSA/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/SadashivGawade321/DSA/tree/master/0115-distinct-subsequences) |
+| [0171-excel-sheet-column-number](https://github.com/SadashivGawade321/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0224-basic-calculator](https://github.com/SadashivGawade321/DSA/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/SadashivGawade321/DSA/tree/master/0227-basic-calculator-ii) |
 | [0344-reverse-string](https://github.com/SadashivGawade321/DSA/tree/master/0344-reverse-string) |
