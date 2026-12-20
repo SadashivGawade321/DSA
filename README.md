@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0908-smallest-range-i](https://github.com/SadashivGawade321/DSA/tree/master/0908-smallest-range-i) |
 | [1025-divisor-game](https://github.com/SadashivGawade321/DSA/tree/master/1025-divisor-game) |
 | [1037-valid-boomerang](https://github.com/SadashivGawade321/DSA/tree/master/1037-valid-boomerang) |
+| [1185-day-of-the-week](https://github.com/SadashivGawade321/DSA/tree/master/1185-day-of-the-week) |
 | [2235-add-two-integers](https://github.com/SadashivGawade321/DSA/tree/master/2235-add-two-integers) |
 | [3870-count-commas-in-range](https://github.com/SadashivGawade321/DSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/SadashivGawade321/DSA/tree/master/3871-count-commas-in-range-ii) |
