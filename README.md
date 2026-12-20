@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/SadashivGawade321/DSA/tree/master/0011-container-with-most-water) |
 | [0402-remove-k-digits](https://github.com/SadashivGawade321/DSA/tree/master/0402-remove-k-digits) |
 | [0420-strong-password-checker](https://github.com/SadashivGawade321/DSA/tree/master/0420-strong-password-checker) |
+| [1323-maximum-69-number](https://github.com/SadashivGawade321/DSA/tree/master/1323-maximum-69-number) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/SadashivGawade321/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SadashivGawade321/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/SadashivGawade321/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/SadashivGawade321/DSA/tree/master/1025-divisor-game) |
 | [1037-valid-boomerang](https://github.com/SadashivGawade321/DSA/tree/master/1037-valid-boomerang) |
 | [1185-day-of-the-week](https://github.com/SadashivGawade321/DSA/tree/master/1185-day-of-the-week) |
+| [1323-maximum-69-number](https://github.com/SadashivGawade321/DSA/tree/master/1323-maximum-69-number) |
 | [2235-add-two-integers](https://github.com/SadashivGawade321/DSA/tree/master/2235-add-two-integers) |
 | [3870-count-commas-in-range](https://github.com/SadashivGawade321/DSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/SadashivGawade321/DSA/tree/master/3871-count-commas-in-range-ii) |
