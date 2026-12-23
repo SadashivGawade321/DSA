@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/SadashivGawade321/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1037-valid-boomerang](https://github.com/SadashivGawade321/DSA/tree/master/1037-valid-boomerang) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/SadashivGawade321/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/SadashivGawade321/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SadashivGawade321/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1512-number-of-good-pairs](https://github.com/SadashivGawade321/DSA/tree/master/1512-number-of-good-pairs) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/SadashivGawade321/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/SadashivGawade321/DSA/tree/master/1025-divisor-game) |
 | [1037-valid-boomerang](https://github.com/SadashivGawade321/DSA/tree/master/1037-valid-boomerang) |
 | [1185-day-of-the-week](https://github.com/SadashivGawade321/DSA/tree/master/1185-day-of-the-week) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/SadashivGawade321/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/SadashivGawade321/DSA/tree/master/1323-maximum-69-number) |
 | [1512-number-of-good-pairs](https://github.com/SadashivGawade321/DSA/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/SadashivGawade321/DSA/tree/master/2235-add-two-integers) |
