@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/SadashivGawade321/DSA/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/SadashivGawade321/DSA/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/SadashivGawade321/DSA/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/SadashivGawade321/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/SadashivGawade321/DSA/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/SadashivGawade321/DSA/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/SadashivGawade321/DSA/tree/master/0075-sort-colors) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/SadashivGawade321/DSA/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/SadashivGawade321/DSA/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/SadashivGawade321/DSA/tree/master/0029-divide-two-integers) |
+| [0048-rotate-image](https://github.com/SadashivGawade321/DSA/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/SadashivGawade321/DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/SadashivGawade321/DSA/tree/master/0069-sqrtx) |
 | [0171-excel-sheet-column-number](https://github.com/SadashivGawade321/DSA/tree/master/0171-excel-sheet-column-number) |
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/SadashivGawade321/DSA/tree/master/0048-rotate-image) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/SadashivGawade321/DSA/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Linked List
 |  |
