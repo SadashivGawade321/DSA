@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/SadashivGawade321/DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/SadashivGawade321/DSA/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/SadashivGawade321/DSA/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/SadashivGawade321/DSA/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/SadashivGawade321/DSA/tree/master/0326-power-of-three) |
 | [0343-integer-break](https://github.com/SadashivGawade321/DSA/tree/master/0343-integer-break) |
 | [0367-valid-perfect-square](https://github.com/SadashivGawade321/DSA/tree/master/0367-valid-perfect-square) |
@@ -454,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/SadashivGawade321/DSA/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/SadashivGawade321/DSA/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/SadashivGawade321/DSA/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
