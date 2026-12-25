@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/SadashivGawade321/DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/SadashivGawade321/DSA/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SadashivGawade321/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/SadashivGawade321/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/SadashivGawade321/DSA/tree/master/0728-self-dividing-numbers) |
 | [0908-smallest-range-i](https://github.com/SadashivGawade321/DSA/tree/master/0908-smallest-range-i) |
 | [1025-divisor-game](https://github.com/SadashivGawade321/DSA/tree/master/1025-divisor-game) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/SadashivGawade321/DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/SadashivGawade321/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/SadashivGawade321/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/SadashivGawade321/DSA/tree/master/0672-bulb-switcher-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/SadashivGawade321/DSA/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Backtracking
 |  |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/SadashivGawade321/DSA/tree/master/0672-bulb-switcher-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/SadashivGawade321/DSA/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Matrix
 |  |
@@ -491,4 +494,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SadashivGawade321/DSA/tree/master/0005-longest-palindromic-substring) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/SadashivGawade321/DSA/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
